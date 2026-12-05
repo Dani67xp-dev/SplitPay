@@ -1,4 +1,4 @@
-name: gastofacil
+name: split_pay
 description: "A new Flutter project."
 publish_to: 'none'
 version: 0.1.0+1
@@ -18,6 +18,8 @@ dependencies:
 
   # Almacenamiento local y seguro
   sqflite: ^2.3.3+1
+  sqflite_common_ffi: ^2.3.3
+  sqflite_common_ffi_web: ^0.4.5+1
   path: ^1.9.0
   shared_preferences: ^2.3.2
   flutter_secure_storage: ^9.2.2
